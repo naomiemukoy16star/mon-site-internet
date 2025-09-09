@@ -1,0 +1,360 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none
+    font-family: poppins, sans-serif;
+}
+:root{
+    --background-color: black;
+    }
+body{
+    min-height: 100vh;
+}
+
+header{
+    position: fixed;
+    background: var(--background-color);
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 9%;
+    transition: all .50s ease;
+}
+.nom{
+    align-items: center;
+    color: white;
+    font-weight: 600;
+    font-family: poppins, sans-serif
+}
+.prenom{
+    align-items: center;
+    color: rgb(1, 219, 219);
+    font-weight: 600;
+    font-family: poppins, sans-serif
+}
+.navLinks{
+    display: flex;
+    text-align: right;
+    font-family: poppins, sans-serif
+}
+.navLinks a{
+    text-align: right;
+    color: white;
+    font-weight: 500;
+    padding: 5px 0;
+    margin: 0 30px;
+    transition: all .30s ease;
+}
+
+.navLinks a:hover, .navLinks a.active{
+    color: rgb(1, 219, 219);
+}
+
+.presentation{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: black;
+    font-size: 2rem;
+    text-align: center;
+    padding: 0 10%;
+    background-color: white;
+    font-family: poppins, sans-serif
+    flex : 1;
+}
+span{
+    color: rgb(1, 219, 219);
+}
+.home{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    padding: 30px 12% 0;
+    align-items: center;
+    gap: 7rem;
+    background-color: white;
+}
+
+.nav-container{
+    padding: 0 15px;
+    text-align: center;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+    margin: 25px 0 30px;
+    font-family: poppins, sans-serif;
+    font-size: 170%;
+}
+button{
+    border-radius: 10px;
+    text-align: center;
+    background-color: rgb(1, 219, 219);
+    color: white;
+    font-size: 20px;
+    padding: 8px 30px;
+    border: none;
+}
+
+.image1{
+    
+}
+
+.two{
+    background-color: gainsboro;
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 15% 0;
+    align-items: center;
+    gap: 7rem;
+    font-family: poppins, sans-serif;
+    font-size: 100%;
+}
+
+.two2{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 90px;
+}
+
+.container{
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+    font-family: poppins, sans-serif
+}
+.box{
+    font-size: 15px;
+    background-color: gainsboro;
+    padding: 24px;
+    width: 300px;
+    height: 200px;
+    border-radius: 5%;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.b{
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+}
+
+h1{
+    color: rgb(1, 219, 219);
+    text-align: center;
+    vertical-align: middle;
+    font-family: poppins sans-serif;
+    bottom: 100%;
+    margin-top: 70px;*
+}
+
+.fff{
+    background-color: gainsboro;
+    padding: 40px 10% 0;
+}
+.four{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    gap: 7rem;
+    font-family: poppins, sans-serif;
+}
+
+.fourone{
+    align-items: center;
+    display: flex;
+}
+
+.sv{
+    background-color: white;
+    padding: 24px;width: 500px;
+    height: 250px;
+    border-radius: 5%;
+    text-align: center;
+}
+.bonnet{
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin: 50px
+    font-family: poppins, sans-serif
+}
+
+.five{
+    background-color: black;
+    height: 100vh
+    display: flex;
+    color: white;
+    font-family: poppins, sans-serif
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.field{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.five1{
+    text-align: center;
+    margin-bottom: 2%;
+}
+
+.f{
+    display: flex;
+    flex-direction: column;
+    padding: 46px;
+    width: 40%;
+    height: 50%;
+    margin: auto;
+}
+
+.information{
+    color: white;
+    font-family: poppins, sans-serif;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5%;
+}
+.ikk{
+    margin-bottom: 2%;
+}
+
+case{
+    width: 300PX;
+    height: 50px;
+    padding: 10px;
+    font-size: 1.2rem;
+}
+
+footer{
+    font-family: poppins, sans-serif;
+    background-color: white;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 9%;
+    transition: all .50s ease;
+}
+.fin1{
+    color: black;
+    text-align: left;
+    align-items: center;
+}
+
+.x{
+    text-align: right;
+    align-items: center
+}
+
+.button{
+    border-radius: 10px;
+    text-align: center;
+    background-color: rgb(1, 219, 219);
+    color: white;
+    font-size: 20px;
+    padding: 8px 30px;
+    border: none;
+    margin-left: 30%;
+    margin-top: 5%;
+}
+
+input, textarea {
+    border-color: rgb(1, 219, 219);
+    border-radius: 3%;
+    border: 20%;
+    border-width: thin;
+    resize: none;
+}
+input{
+    font-size: medium;
+}
+
+.progress-container {
+        width: 300px;
+        height: 10px;
+        background-color: #eee;
+        border-radius: 10px;
+        overflow: hidden; 
+        margin: 5px 0;
+    }
+
+.progress-bar {
+        height: 100%; 
+        width: 75%;
+        background-color: rgb(1, 219, 219);
+        border-radius: 10px; 
+        text-align: center; 
+        line-height: 20px;
+        color: white;
+    }
+
+.rec{
+    margin-right: 200px;
+}
+
+.cercle-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative; 
+}
+
+.cercle-image img {
+  width: 100%; 
+  height: 100%;
+  object-fit: cover;
+}
+
+#jeu-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+input[type="number"] {
+    padding: 8px;
+    margin: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(1, 219, 219);;
+}
